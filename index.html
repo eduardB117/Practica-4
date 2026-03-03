@@ -1,0 +1,115 @@
+<html>
+	<head>
+		<title> practica4 </title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
+		<style type="text/css">
+			h1,h2{
+				font-family: 'Bitcount Grid Double Ink';
+				color: green;
+				font-size: 30px;
+			}
+			input[type=submit]{
+				background-color: #28a745;
+				font-size: 38px;
+				font-family: 'impact';
+				color: white;
+				border-color: red;
+				border-radius: 10px;
+			}
+			input[type='password'],input[type='email'],select,textarea{
+				border-color: orange;
+				border-radius: 5px;
+				color: red;
+			}
+			input[type='text']{
+				border-color: orange;
+				border-radius: 5px;
+				color: red;
+				font-family: 'Bitcount Grid Double Ink';
+			}
+		</style>
+	</head>
+	
+<body>
+
+
+
+<br><br><br>
+	<center>
+		<h1>Eduardo Enrique Balsimelli Marino</h1>
+		<h2>TECNM Campus Acapulco</h2>
+	<form>
+
+				<table>
+
+					<tr>
+						<td> Ingrese su nombre completo: </td>
+						<td><input type=text name="nombrecompleto" size="50">  </td>
+					</tr>
+
+
+				<tr>
+						<td>Ingrese sus apellidos:  </td>
+						<td> <input type=text name="apellidos" size="50"> </td>
+					</tr>
+
+
+					<tr>
+						<td>Ingrese su correo elec. </td>
+						<td> <input type=email name="correo" size="50"> </td>
+					</tr>
+
+
+					<tr>
+						<td>  Ingresa una contraseña:</td>
+						<td>   <input type=password name="contrasena" maxlength="8" size="8"></td>
+					</tr>
+
+
+					<tr>
+						<td> Ingresa tu carrera:  </td>
+						<td> <select name="carrera">
+					<option value="" disabled selected>-- Seleccione una carrera --</option>
+					<option value="" disabled>-----Licenciaturas</option>
+					<option value="la">Lic. en Administración</option>
+					<option value="cp">Contador Público</option>
+					<option value="" disabled>-----Ingenierías</option>
+					<option value="arq">Arquitectura</option>
+					<option value="isc">Ing. Sistemas</option>
+					<option value="ige">Ing. Gestión</option>
+					<option value="ibq">Ing. Bioquímica</option>
+					<option value="iem">Ing. Electromecánica</option>
+				</select> </td>
+					</tr>
+
+					<tr>
+						<td> Ingresa tu genero:  </td>
+						<td> <input type=radio name="genero" value="masculino">MASCULINO
+				<input type=radio name="genero" value="femenino">FEMENINO </td>
+					</tr>
+
+
+				<tr>
+						<td> Cursos tomados:  </td>
+						<td><input type=checkbox name="curso_tomado" value="css">CSS
+				<input type=checkbox name="curso" value="php">PHP
+				<input type=checkbox name="curso" value="c++">C++  </td>
+					</tr>
+
+					<tr>
+						<td> Algún comentario: </td>
+						<td> <textarea name="comentario" cols="50" rows="5"></textarea> </td>
+					</tr>
+
+				</table>
+
+
+		<br>
+		<input type="submit" value="Enviar Datos">
+	</form>
+	</center>
+
+</body>
+</html>
